@@ -492,4 +492,14 @@ Newer versions must keep reading older data and exports:
 
 ## License
 
-AGPL-3.0-or-later — see [LICENSE](LICENSE).
+Copyright (C) 2026 Olav Surawski (o-valo).
+
+AGPL-3.0-or-later — see [LICENSE](LICENSE). Powered by AI
+
+This project was developed with the support of AI-assisted tools for the code
+changes and the documentation. The code, the tests and the architecture
+decisions come from a human being who is responsible for them; remaining
+defects are the responsibility of the project.
+
+The models used are not named. The tools used have no influence on the licence:
+the project remains under AGPL-3.0-or-later (see [LICENSE](LICENSE)).
