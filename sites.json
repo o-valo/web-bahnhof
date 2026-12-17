@@ -1,0 +1,45 @@
+{
+  "sites": [
+    {
+      "name": "beispiel-web",
+      "content": "content",
+      "assets": "assets",
+      "titel": "beispiel.de",
+      "manifest": "Web-Bahnhof — Demo-Inhalte für eine statische Seite",
+      "plugin": "static",
+      "env_prefix": "STRATO",
+      "navigation": [
+        {
+          "titel": "Impressum",
+          "seite": "impressum"
+        },
+        {
+          "titel": "Datenschutz",
+          "seite": "datenschutz"
+        },
+        {
+          "titel": "Kontakt",
+          "seite": "kontakt"
+        }
+      ]
+    },
+    {
+      "name": "zweite-webseite",
+      "content": "sites/zweite-webseite/content",
+      "titel": "zweite-webseite.de",
+      "manifest": "Zweite Seite — Demo für mehrere Websites",
+      "plugin": "static",
+      "env_prefix": "SITE_ZWEITE_WEBSEITE",
+      "design": "zeitung"
+    },
+    {
+      "name": "forum",
+      "content": "sites/forum/content",
+      "titel": "forum",
+      "manifest": "Forum — Demo für das Forum-Plugin",
+      "plugin": "forum",
+      "env_prefix": "SITE_FORUM",
+      "design": "standard"
+    }
+  ]
+}

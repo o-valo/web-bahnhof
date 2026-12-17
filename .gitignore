@@ -1,0 +1,30 @@
+# Build-Ausgabe und Laufzeitzustand
+dist/
+.last_deploy_hash
+.last_deploy_hash.*
+.web_bahnhof.lock
+
+# Zugangsdaten
+.env
+.env.bak*
+.env.*.bak*
+.cms-benutzer.json
+.cms-passwort.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Protokolle, Laufzeitzustand und Sicherungen
+*.log
+.bahnhof.pid
+.bahnhof.state
+*.bak
+*.bak-*
+
+# Editor / OS
+.DS_Store
+*.swp

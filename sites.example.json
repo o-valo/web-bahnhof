@@ -1,0 +1,28 @@
+{
+  "sites": [
+    {
+      "name": "beispiel-web",
+      "content": "content",
+      "assets": "assets",
+      "titel": "beispiel.de",
+      "manifest": "Kurzer Spruch · zweiter Teil",
+      "plugin": "static",
+      "env_prefix": "STRATO",
+      "design": "standard",
+      "navigation": [
+        { "titel": "Impressum", "seite": "impressum" },
+        { "titel": "Datenschutz", "seite": "datenschutz" },
+        { "titel": "Kontakt", "seite": "kontakt" },
+        { "titel": "GitHub", "url": "https://github.com/beispiel" }
+      ]
+    },
+    {
+      "name": "beispiel-forum",
+      "content": "sites/forum/content",
+      "titel": "Forum",
+      "manifest": "",
+      "plugin": "forum",
+      "env_prefix": "SITE_FORUM"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+/* Design: hell – helle Seite, serifenlose Schrift */
+  :root {
+    --bg: #f8f8f6;
+    --fg: #1d2228;
+    --muted: #5b6470;
+    --accent: #0b5fa5;
+    --border: #d9dde3;
+    --quote-bg: #eef1f5;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 2rem 1.25rem;
+    background-color: var(--bg);
+    color: var(--fg);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.7;
+    font-size: 1.05rem;
+  }
+  main { max-width: 740px; margin: 0 auto; }
+  nav.site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: .75rem;
+    margin-bottom: 2rem;
+    font-size: .95rem;
+  }
+  nav.site-nav a { color: var(--muted); text-decoration: none; }
+  nav.site-nav a:hover, nav.site-nav a.an { color: var(--accent); }
+  header { border-bottom: 1px solid var(--border); padding-bottom: 1.25rem; margin-bottom: 2rem; }
+  h1 { font-size: 1.8rem; margin: 0 0 0.4rem 0; color: var(--fg); word-break: break-word; letter-spacing: -0.01em; }
+  .subtitle { color: var(--muted); font-size: 0.95rem; margin: 0; }
+  h2 { font-size: 1.25rem; margin-top: 2rem; margin-bottom: 0.75rem; color: var(--fg); }
+  p { margin: 0 0 1.1rem 0; }
+  a { color: var(--accent); }
+  pre { background: var(--quote-bg); border: 1px solid var(--border); border-radius: 4px; padding: .9rem 1rem; overflow-x: auto; }
+  code { background: var(--quote-bg); padding: .1em .3em; border-radius: 3px; }
+  pre code { background: none; padding: 0; }
+  blockquote {
+    margin: 1.5rem 0;
+    padding: 1rem 1.25rem;
+    background-color: var(--quote-bg);
+    border-left: 3px solid var(--accent);
+    color: var(--muted);
+    font-style: italic;
+  }
+  blockquote p { margin: 0; }
+  ul { padding-left: 1.25rem; margin: 0 0 1.5rem 0; }
+  li { margin-bottom: 0.65rem; }
+  img { max-width: 100%; height: auto; }
+  hr { border: 0; border-top: 1px solid var(--border); }
+  .meta { color: var(--muted); font-size: 0.88rem; }
+  ul.posts { list-style: none; padding-left: 0; }
+  ul.posts li { border-bottom: 1px solid var(--border); padding-bottom: .65rem; }
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.88rem;
+  }

@@ -1,0 +1,5 @@
+{
+  "env_datei": ".env",
+  "sites_datei": "sites.json",
+  "api_freigabe": false
+}
