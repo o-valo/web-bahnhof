@@ -503,3 +503,5 @@ defects are the responsibility of the project.
 
 The models used are not named. The tools used have no influence on the licence:
 the project remains under AGPL-3.0-or-later (see [LICENSE](LICENSE)).
+
+![Web-Bahnhof – Verwaltung (CMS) with the list of articles](foto.jpg)
